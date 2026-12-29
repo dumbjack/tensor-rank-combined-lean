@@ -1,3 +1,9 @@
+> **Superseded**: This combined repository has been superseded and is **not** the active Palomar submission version. All seven target theorems are now covered (together with two additional generic-rank results) by two clean, independently preflight-verified suites:
+> - **Generic CP rank suite (5 theorems, covers Part 1, Part 6, Part 7)**: [`dumbjack/tensor-rank-generic-3tensors-lean`](https://github.com/dumbjack/tensor-rank-generic-3tensors-lean)
+> - **Maximal CP rank suite (4 theorems, covers Part 2, Part 3, Part 4, Part 5)**: [`dumbjack/tensor-rank-maximal-3tensors-lean`](https://github.com/dumbjack/tensor-rank-maximal-3tensors-lean)
+>
+> This repository is retained solely for historical record.
+
 # Seven rank results for complex 3-tensors
 
 Three generic CP rank formulas, three exact maximal CP ranks and one upper bound for square slices. The generic results treat the critical boundary, the range above it and the 3 × 2p × 2p family for p ≥ 2. The other four results concern near-full third dimension, 3 × 3 × 3, two slices and square slices. Each statement includes its own dimension hypotheses.
